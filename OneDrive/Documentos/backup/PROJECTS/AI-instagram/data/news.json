@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "slug": "gpt-5-released-openai",
+    "title": "OpenAI Releases GPT-5: What You Need to Know",
+    "summary": "OpenAI's latest model GPT-5 brings multimodal reasoning, faster responses, and improved accuracy across all tasks. Here's a full breakdown.",
+    "content": "OpenAI has officially released GPT-5, its most powerful language model to date. The new model features enhanced multimodal capabilities, allowing it to process text, images, audio, and video simultaneously. GPT-5 shows significant improvements in reasoning, coding, and mathematical problem-solving compared to its predecessor.\n\nKey highlights include a 40% improvement in benchmark scores, real-time web browsing capabilities, and a new memory system that allows the model to remember past conversations across sessions. The model is available to ChatGPT Plus users immediately, with API access rolling out over the next few weeks.\n\nDevelopers are particularly excited about the improved function calling and structured output features, which make it easier to build reliable AI-powered applications.",
+    "category": "Models",
+    "date": "2026-03-25",
+    "readTime": "4 min read",
+    "tags": ["OpenAI", "GPT-5", "LLM"],
+    "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=800&q=80"
+  },
+  {
+    "id": "2",
+    "slug": "google-gemini-ultra-update",
+    "title": "Google's Gemini Ultra Gets Major Update with 1M Token Context",
+    "summary": "Google expands Gemini Ultra's context window to 1 million tokens, enabling analysis of entire codebases and books in a single prompt.",
+    "content": "Google has announced a significant update to Gemini Ultra, expanding its context window to an unprecedented 1 million tokens. This allows users to feed entire books, codebases, or hours of video into the model in a single session.\n\nThe update also includes improved reasoning capabilities and a new 'Deep Think' mode for complex multi-step problems. Google claims the model now outperforms humans on several professional benchmarks including medical licensing exams and legal bar exams.\n\nThe expanded context window opens up new possibilities for research, legal document analysis, and software development. Early users are reporting being able to debug entire applications by feeding all source files at once.",
+    "category": "Models",
+    "date": "2026-03-22",
+    "readTime": "3 min read",
+    "tags": ["Google", "Gemini", "LLM"],
+    "image": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=800&q=80"
+  },
+  {
+    "id": "3",
+    "slug": "ai-healthcare-diagnostics-breakthrough",
+    "title": "AI Detects Cancer 5 Years Earlier Than Doctors in New Study",
+    "summary": "A new AI model trained on 10 million scans can detect early-stage pancreatic cancer with 95% accuracy, potentially saving millions of lives.",
+    "content": "Researchers at MIT and Harvard have developed an AI system that can detect early-stage pancreatic cancer up to 5 years before traditional diagnostic methods. The model, trained on over 10 million CT scans, achieves 95% accuracy in identifying pre-cancerous lesions that human radiologists typically miss.\n\nPancreatic cancer has one of the lowest survival rates because it is rarely caught early. This breakthrough could fundamentally change treatment outcomes. The AI system works by identifying microscopic patterns in CT scans that correlate with future cancer development.\n\nThe research team is now working with the FDA for approval to deploy the system in hospitals across the United States. Several major hospital networks have already signed agreements to pilot the technology.",
+    "category": "Healthcare",
+    "date": "2026-03-20",
+    "readTime": "5 min read",
+    "tags": ["Healthcare", "Medical AI", "Cancer Detection"],
+    "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&q=80"
+  },
+  {
+    "id": "4",
+    "slug": "ai-coding-tools-comparison-2026",
+    "title": "Best AI Coding Tools in 2026: GitHub Copilot vs Cursor vs Claude",
+    "summary": "We tested the top AI coding assistants for 30 days across 500 real-world coding tasks. Here are the results.",
+    "content": "The AI coding assistant market has exploded in 2026, with dozens of tools competing for developer attention. We spent 30 days testing GitHub Copilot, Cursor, Claude Code, and several others across 500 real coding tasks ranging from simple bug fixes to building full applications.\n\nGitHub Copilot excels at autocomplete and integrates seamlessly with VS Code. Cursor stands out for its chat-based interface that understands entire codebases. Claude Code impresses with its ability to reason through complex architectural problems.\n\nOverall, we found that developers who use any AI coding assistant are 55% more productive on average. The best tool depends on your workflow — Copilot for autocomplete lovers, Cursor for refactoring, and Claude Code for complex problem-solving.",
+    "category": "Tools",
+    "date": "2026-03-18",
+    "readTime": "7 min read",
+    "tags": ["Coding", "GitHub Copilot", "Cursor", "Developer Tools"],
+    "image": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=800&q=80"
+  },
+  {
+    "id": "5",
+    "slug": "ai-art-generator-sora-2-release",
+    "title": "OpenAI's Sora 2 Can Generate 10-Minute HD Videos from Text",
+    "summary": "Sora 2 is here and it's a massive leap forward — full HD, 10-minute videos, consistent characters, and cinematic quality.",
+    "content": "OpenAI has released Sora 2, a major upgrade to its text-to-video generation model. The new version can generate up to 10 minutes of HD video from a text prompt, a massive jump from the 60-second limit of the original Sora.\n\nSora 2 maintains consistent characters and physics throughout long sequences, addressing one of the biggest complaints about the first version. The model can also extend existing videos, change styles, and merge multiple clips seamlessly.\n\nFilmmakers and content creators are already experimenting with the tool, with some short films made entirely with Sora 2 receiving millions of views. The technology is raising important questions about the future of traditional video production.",
+    "category": "Creative AI",
+    "date": "2026-03-15",
+    "readTime": "4 min read",
+    "tags": ["Sora", "Video AI", "OpenAI", "Creative Tools"],
+    "image": "https://images.unsplash.com/photo-1536240478700-b869ad10e128?w=800&q=80"
+  },
+  {
+    "id": "6",
+    "slug": "eu-ai-act-full-implementation",
+    "title": "EU AI Act Now Fully in Effect: What Changes for Businesses",
+    "summary": "The EU AI Act reached full implementation in March 2026. Here's what every business using AI needs to know about compliance.",
+    "content": "The European Union's AI Act has now reached full implementation, making it the world's most comprehensive AI regulation framework. Businesses operating in the EU or serving EU customers must comply with strict rules around transparency, risk assessment, and human oversight for AI systems.\n\nHigh-risk AI systems — including those used in hiring, credit scoring, and law enforcement — must now undergo third-party audits before deployment. General-purpose AI models must publish detailed technical documentation and comply with copyright rules for training data.\n\nNon-compliance can result in fines of up to €35 million or 7% of global annual revenue. Several US tech companies have already received warning letters, and the first major enforcement actions are expected in Q2 2026.",
+    "category": "Policy",
+    "date": "2026-03-10",
+    "readTime": "6 min read",
+    "tags": ["EU AI Act", "Regulation", "Policy", "Compliance"],
+    "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&q=80"
+  }
+]

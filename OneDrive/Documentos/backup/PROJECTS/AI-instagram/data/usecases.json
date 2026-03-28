@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "title": "AI in Cancer Diagnosis",
+    "category": "Healthcare",
+    "description": "AI models analyze thousands of medical scans per second and detect cancer at stage 1 with higher accuracy than experienced radiologists, enabling early treatment and saving lives.",
+    "tools": ["Google Health AI", "DeepMind MedPaLM", "IBM Watson Health"],
+    "impact": "Early cancer detection rate increased by 40%",
+    "icon": "🏥",
+    "realExample": "NHS UK deployed AI screening for breast cancer, catching 13% more cases than human radiologists alone."
+  },
+  {
+    "id": "2",
+    "title": "AI Code Generation",
+    "category": "Coding",
+    "description": "Developers use AI assistants to write, debug, and review code in real time. AI can generate entire functions, explain legacy code, and suggest security fixes instantly.",
+    "tools": ["GitHub Copilot", "Cursor", "Claude Code", "Tabnine"],
+    "impact": "55% increase in developer productivity",
+    "icon": "💻",
+    "realExample": "Microsoft reported that 46% of all code on GitHub is now written with AI assistance."
+  },
+  {
+    "id": "3",
+    "title": "AI Customer Support",
+    "category": "Business",
+    "description": "AI chatbots handle thousands of customer queries simultaneously, resolve issues 24/7, and escalate complex problems to humans — reducing costs and improving satisfaction.",
+    "tools": ["ChatGPT API", "Intercom AI", "Zendesk AI", "Freshdesk"],
+    "impact": "70% reduction in support ticket resolution time",
+    "icon": "🤖",
+    "realExample": "Klarna's AI assistant handles 2.3 million conversations per month, doing the work of 700 full-time agents."
+  },
+  {
+    "id": "4",
+    "title": "AI Personalized Learning",
+    "category": "Education",
+    "description": "AI tutors adapt to each student's learning pace, identify knowledge gaps, and create personalized lessons in real time — making quality education accessible to everyone.",
+    "tools": ["Khan Academy Khanmigo", "Duolingo AI", "Coursera AI Coach"],
+    "impact": "2x faster skill acquisition compared to traditional methods",
+    "icon": "🎓",
+    "realExample": "Khan Academy's AI tutor helped students improve math scores by an average of 30% in one semester."
+  },
+  {
+    "id": "5",
+    "title": "AI Image & Video Creation",
+    "category": "Art & Design",
+    "description": "Artists and marketers generate stunning images, logos, and videos from text prompts in seconds. AI handles iterations and style variations that would take designers days.",
+    "tools": ["Midjourney", "DALL-E 3", "Adobe Firefly", "Sora"],
+    "impact": "90% faster visual content creation",
+    "icon": "🎨",
+    "realExample": "Coca-Cola used AI-generated art for their 2025 holiday campaign, creating 1000+ unique visuals in 2 days."
+  },
+  {
+    "id": "6",
+    "title": "AI Financial Fraud Detection",
+    "category": "Finance",
+    "description": "Banks use AI to monitor millions of transactions in real time, detect unusual patterns, and block fraudulent activity before money is lost — protecting both customers and institutions.",
+    "tools": ["Stripe Radar", "Mastercard AI", "PayPal AI Risk Engine"],
+    "impact": "60% reduction in fraud losses",
+    "icon": "💰",
+    "realExample": "Mastercard's AI system prevents $35 billion in fraud annually by analyzing 75 billion transactions per year."
+  },
+  {
+    "id": "7",
+    "title": "AI Crop Disease Detection",
+    "category": "Agriculture",
+    "description": "Farmers use AI-powered smartphone apps to photograph crops. The AI identifies diseases, pests, and nutrient deficiencies instantly — preventing crop losses in developing nations.",
+    "tools": ["PlantVillage AI", "Microsoft FarmBeats", "CropIn"],
+    "impact": "30% reduction in crop losses",
+    "icon": "🌾",
+    "realExample": "PlantVillage has helped over 5 million farmers in Africa identify crop diseases using a simple smartphone photo."
+  },
+  {
+    "id": "8",
+    "title": "AI Legal Document Review",
+    "category": "Legal",
+    "description": "Law firms use AI to review thousands of contracts, flag risky clauses, and summarize legal documents in minutes — work that used to take junior lawyers weeks.",
+    "tools": ["Harvey AI", "Clio AI", "LexisNexis AI", "Ironclad AI"],
+    "impact": "80% faster document review",
+    "icon": "⚖️",
+    "realExample": "Allen & Overy law firm uses Harvey AI to review contracts, saving 6,000+ hours of lawyer time per month."
+  },
+  {
+    "id": "9",
+    "title": "AI Mental Health Support",
+    "category": "Healthcare",
+    "description": "AI chatbots provide 24/7 mental health support, mood tracking, and cognitive behavioral therapy exercises for people who can't access traditional therapy due to cost or availability.",
+    "tools": ["Woebot", "Wysa", "Replika"],
+    "impact": "45% reduction in anxiety symptoms reported by users",
+    "icon": "🧠",
+    "realExample": "Woebot has delivered over 100 million messages of mental health support to users in 130+ countries."
+  },
+  {
+    "id": "10",
+    "title": "AI Supply Chain Optimization",
+    "category": "Business",
+    "description": "AI predicts demand, optimizes inventory levels, and reroutes shipments in real time — helping companies avoid stockouts, reduce waste, and cut logistics costs significantly.",
+    "tools": ["Google Cloud AI", "IBM Supply Chain AI", "o9 Solutions"],
+    "impact": "25% reduction in supply chain costs",
+    "icon": "📦",
+    "realExample": "Walmart uses AI to manage 500 million product combinations across its supply chain, reducing overstock by 15%."
+  },
+  {
+    "id": "11",
+    "title": "AI Language Translation",
+    "category": "Communication",
+    "description": "Real-time AI translation breaks language barriers in business meetings, medical consultations, and international collaborations — enabling seamless global communication.",
+    "tools": ["Google Translate AI", "DeepL", "Microsoft Translator"],
+    "impact": "Supports 200+ languages with near-human accuracy",
+    "icon": "🌍",
+    "realExample": "Doctors Without Borders uses AI translation in crisis zones to communicate with patients in 40+ languages instantly."
+  },
+  {
+    "id": "12",
+    "title": "AI Music Composition",
+    "category": "Art & Design",
+    "description": "AI composes original music for videos, games, and films in seconds. Musicians use it to generate backing tracks, explore new genres, and overcome creative blocks.",
+    "tools": ["Suno AI", "Udio", "AIVA", "Amper Music"],
+    "impact": "10x faster music production workflow",
+    "icon": "🎵",
+    "realExample": "Over 50 million AI-generated songs were created in 2025 using Suno AI, with some reaching streaming charts."
+  }
+]
